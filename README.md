@@ -8,7 +8,7 @@ Full-Stack Software Developer and Data Analyst with 3 years of experience (2024�
 ## 🎓 Education & Certifications
 
 * Conquer Academy (Conquer Blocks):
-Master in Full-Stack Development – IEAD (Instituto Europeo de Alta Dirección) & Universidad Isabel I (Isabel I University), Degree internationally validated in Europe (Currently in the official issuance process). Built scalable decoupled architectures, aligned with rigorous European software engineering standards.
+Master in Full-Stack Development – IEAD (Instituto Europeo de Alta Dirección) & Universidad Isabel I (Isabel I University), Degree internationally validated in Europe. Built scalable decoupled architectures, aligned with rigorous European software engineering standards.
 * **Bilingual English/Spanish** – Professional Working Proficiency
 
 ---
