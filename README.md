@@ -3,8 +3,7 @@
 </p>
 
 ## 🚀 About Me
-Full-Stack Developer focused on building scalable SaaS platforms, automated financial systems, and reservation engines for retail and local services. Trained at Conquer Academy, I leverage my natural curiosity and my professional background in music to bring deep discipline, structured logical problem-solving, and strong collaboration to engineering teams.
-Bilingual in English (C1) and Spanish, eager to drive value within dynamic programming teams.
+Full-Stack Software Developer and Data Analyst with 3 years of experience (2024–2026) designing, developing, and maintaining end-to-end web applications, RESTful APIs, and relational databases in the healthcare sector. With a methodical and analytical approach, I specialize in building scalable SaaS and operational automation tools while collecting, cleaning, auditing, and validating data to track real-time commercial and inventory KPIs. Bilingual in English (C1) and Spanish, with strong proficiency in Javascript/TypeScript(React), Python, SQL (PostgreSQL, MySQL), Docker, Git, Microsoft Excel, and data visualization in Google Looker Studio and Power BI.
 
 ## 🎓 Education & Certifications
 
